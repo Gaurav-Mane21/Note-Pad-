@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Advanced Quick Notes</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Advanced Quick Note App</h1>
+
+    <form action="/add" method="POST">
+
+        <textarea
+            name="content"
+            placeholder="Write your note..."
+            required>
+        </textarea>
+
+        <button type="submit">Add Note</button>
+
+    </form>
+
+    <div class="notes">
+
+        {% for note in notes %}
+
+        <div class="note-card">
+
+            <form action="/edit/{{ note[0] }}" method="POST">
+
+                <textarea
+                    name="updated_note"
+                    class="edit-box">{{ note[1] }}</textarea>
+
+                <p class="time">
+                    {{ note[2] }}
+                </p>
+
+                <button type="submit" class="edit-btn">
+                    Update
+                </button>
+
+                <a href="/delete/{{ note[0] }}" class="delete-btn">
+                    Delete
+                </a>
+
+            </form>
+
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+</div>
+
+</body>
+</html>

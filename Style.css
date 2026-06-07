@@ -1,0 +1,67 @@
+body{
+    margin:0;
+    padding:0;
+    font-family: Arial;
+    background:#f0f2f5;
+}
+
+.container{
+    width:700px;
+    margin:auto;
+    margin-top:40px;
+}
+
+h1{
+    text-align:center;
+}
+
+textarea{
+    width:100%;
+    padding:12px;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+button{
+    padding:10px 20px;
+    margin-top:10px;
+    border:none;
+    background:#007bff;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.notes{
+    margin-top:30px;
+}
+
+.note-card{
+    background:white;
+    padding:15px;
+    margin-top:15px;
+    border-radius:10px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+.edit-box{
+    height:80px;
+}
+
+.time{
+    color:gray;
+    font-size:14px;
+}
+
+.edit-btn{
+    background:green;
+}
+
+.delete-btn{
+    background:red;
+    color:white;
+    padding:10px 15px;
+    text-decoration:none;
+    border-radius:5px;
+    margin-left:10px;
+}
